@@ -10,6 +10,6 @@ Profile → Privacy and settings → Your data → Remove Profile and Game Data
 
 you can delete the highscore and all pairatroopers data from Google Play
 
-If you need help, please email neingamingstudios gmail (you know the drill)
+If you need help, please email neingamingstudios gmail (you know how to reach us, commented some things out to prevent mail scraping)
 
 Google themselves may retain certain data as required for security, fraud prevention, or legal obligations.
