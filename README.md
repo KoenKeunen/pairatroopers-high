@@ -10,6 +10,4 @@ Profile → Privacy and settings → Your data → Remove Profile and Game Data
 
 you can delete your name from the Google Play rankings.
 
-If you need help, please email neingamingstudios gmail (you know how to reach us, commented some things out to prevent mail scraping)
-
 Google themselves may retain certain data as required for security, fraud prevention, or legal obligations.
