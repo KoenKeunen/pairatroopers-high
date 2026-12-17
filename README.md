@@ -8,6 +8,6 @@ You can delete yourself from the leaderboard in Google's Play Games app. In
 
 Profile → Privacy and settings → Your data → Remove Profile and Game Data
 
-you can delete your name from the Google Play rankings.
+you can delete your name Google Play rankings.
 
 Google themselves may retain certain data as required for security, fraud prevention, or legal obligations.
